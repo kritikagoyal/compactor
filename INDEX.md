@@ -2,10 +2,11 @@
 
 > Automated daily technical intelligence in Distributed Systems, Databases, Storage Engines, and Infrastructure.
 
-**Total Editions:** 59
+**Total Editions:** 60
 
 | Date | Digest Link | Total Articles | Key Topics |
 | :--- | :--- | :---: | :--- |
+| 2026-11-30 | [Browse Day's Articles](report/2026-11-30/README.md) | 4 | `databases`, `distributed-systems` |
 | 2026-11-27 | [Browse Day's Articles](report/2026-11-27/README.md) | 2 | `databases`, `distributed-systems` |
 | 2026-11-26 | [Browse Day's Articles](report/2026-11-26/README.md) | 3 | `container`, `databases`, `distributed-systems`, `docker` |
 | 2026-11-25 | [Browse Day's Articles](report/2026-11-25/README.md) | 2 | `aws`, `cloud`, `databases`, `distributed-systems` |
